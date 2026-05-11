@@ -525,16 +525,135 @@
 
 ## Race Results Timeline
 
-| Date | Race | Distance | Notes |
-|------|------|----------|-------|
-| Dec 2024 | Gymnastics House | ~5K | First race |
-| Jan 2025 | 2nd Aws Decominator Run | ~5K | Street race |
-| Jan 2025 | Athens Half Marathon | 21.1K | First Half Marathon |
-| May 2025 | Roundup Trail 2025 | ~10K | Trail race |
-| Jun 2025 | Geokas Night Run | ~10K | Night race |
-| Aug 2025 | Ioannina Lake Run | ~30K | Longest race distance |
-| Oct 2025 | Athens 10K Marathon 2025 | 10K | 10K race |
-| Dec 2025 | Christmas Race (Γιορτινη Αποστολη) | ~10K | Festive race |
+| Date | Race | Distance | Time | Avg Pace | Notes |
+|------|------|----------|------|----------|-------|
+| Dec 2024 | Gymnastics House | ~5K | — | — | First race |
+| Jan 2025 | 2nd Aws Decominator Run | ~5K | — | — | Street race |
+| Jan 2025 | Athens Half Marathon | 21.1K | — | — | First Half Marathon |
+| May 2025 | Roundup Trail 2025 | ~10K | — | — | Trail race |
+| Jun 2025 | Geokas Night Run | ~10K | — | — | Night race |
+| Aug 2025 | Ioannina Lake Run | ~30K | — | — | Longest race distance |
+| Oct 2025 | Athens 10K Marathon 2025 | 10K | — | — | 10K race |
+| Dec 2025 | Christmas Race (Γιορτινη Αποστολη) | ~10K | — | — | Festive race |
+| 2026 | Trail Race (hilly) | 10.28K | 51:55 | 5:03/km | +265m elev, 166 avg HR |
+| 2026 | Half Marathon (flat) | 20.94K | **1:27:11** | **4:10/km** | Huge PR! 167 avg HR |
+| 2026 | Trail/Road Race (hilly) | 14.82K | 1:02:50 | 4:14/km | Beat goal by 25:10! +172m |
+| 2026 | 10K Race (flat) | 10.03K | **39:25** | **3:56/km** | Sub-40 10K! 170 avg HR |
+
+---
+
+## Detailed Race Reports (2026)
+
+### Race: Trail Run — 10.28 km (hilly)
+
+| Metric | Value |
+|--------|-------|
+| **Distance** | 10.28 km |
+| **Time** | 51:55 |
+| **Avg Pace** | 5:03/km |
+| **Best Pace** | 3:26/km |
+| **Avg HR** | 166 bpm |
+| **Max HR** | 178 bpm |
+| **Elevation** | +265m / -262m |
+| **Cadence** | 167 spm avg |
+| **Stride Length** | 1.16m |
+| **Ground Contact** | 247 ms |
+| **Power** | 324W avg / 487W max |
+| **Calories** | 757 |
+| **Sweat Loss** | 776 ml |
+| **Training Effect** | 4.7 Aerobic (Highly Impacting) |
+| **Perceived Effort** | 5/10 Hard |
+| **Feeling** | Strong |
+| **Run/Walk** | 47:27 run / 4:21 walk |
+
+**Notes:** Solid trail effort with significant elevation. Walking on climbs was smart pacing for a hilly 10K trail.
+
+---
+
+### Race: Half Marathon — 20.94 km (flat road)
+
+| Metric | Value |
+|--------|-------|
+| **Distance** | 20.94 km |
+| **Time** | **1:27:11** |
+| **Avg Pace** | **4:10/km** |
+| **Best Pace** | 3:07/km |
+| **Avg HR** | 167 bpm |
+| **Max HR** | 175 bpm |
+| **Elevation** | +81m / -84m (flat) |
+| **Cadence** | 185 spm avg |
+| **Stride Length** | 1.29m |
+| **Ground Contact** | 221 ms |
+| **Power** | 357W avg / 471W max |
+| **Calories** | 1,302 |
+| **Sweat Loss** | 1,452 ml |
+| **Temperature** | 17.1°C avg |
+| **Training Effect** | 5.0 Aerobic (Overreaching) |
+| **Perceived Effort** | 8/10 Very Hard |
+| **Feeling** | Strong |
+| **Run/Walk** | Full run (no walking) |
+| **Stamina** | 94% → 22% (deep dig) |
+
+**Notes:** Outstanding half marathon performance! 4:10/km average on a flat course is elite-level for an 18-month runner. Negative/even splits implied by consistent pace. HR stayed controlled at 167 avg despite maximal effort. Finished with stamina at 22% — gave everything.
+
+---
+
+### Race: Trail/Road Race — 14.82 km (hilly)
+
+| Metric | Value |
+|--------|-------|
+| **Distance** | 14.82 km |
+| **Time** | 1:02:50 |
+| **Avg Pace** | 4:14/km |
+| **Grade-Adj Pace** | 4:12/km |
+| **Best Pace** | 3:46/km |
+| **Avg HR** | 169 bpm |
+| **Max HR** | 176 bpm |
+| **Elevation** | +172m / -172m |
+| **Cadence** | 184 spm avg |
+| **Stride Length** | 1.27m |
+| **Ground Contact** | 223 ms |
+| **Power** | 359W avg / 456W max |
+| **Calories** | 920 |
+| **Sweat Loss** | 1,047 ml |
+| **Temperature** | 18.6°C avg |
+| **Training Effect** | 5.0 Aerobic (Overreaching) |
+| **Perceived Effort** | 7/10 Very Hard |
+| **Feeling** | Strong |
+| **Goal Time** | 1:28:00 |
+| **Actual Time** | 1:02:50 |
+| **Difference** | **-25:10 ahead of goal!** |
+| **Stamina** | 97% → 37% |
+
+**Notes:** Crushed the goal time by over 25 minutes. With 172m of climbing at 4:14/km pace, this shows exceptional fitness on undulating terrain. The conservative goal suggests this may have been a first attempt at this distance/course.
+
+---
+
+### Race: 10K — 10.03 km (flat road)
+
+| Metric | Value |
+|--------|-------|
+| **Distance** | 10.03 km |
+| **Time** | **39:25** |
+| **Avg Pace** | **3:56/km** |
+| **Best Pace** | 3:13/km |
+| **Avg HR** | 170 bpm |
+| **Max HR** | 177 bpm |
+| **Elevation** | +12m / -14m (pancake flat) |
+| **Cadence** | 184 spm avg |
+| **Stride Length** | 1.37m |
+| **Ground Contact** | 215 ms |
+| **Power** | 377W avg / 478W max |
+| **Calories** | 597 |
+| **Sweat Loss** | 656 ml |
+| **Temperature** | 21.7°C avg |
+| **Training Effect** | 4.9 Aerobic (Highly Impacting) |
+| **Perceived Effort** | 8/10 Very Hard |
+| **Feeling** | Strong |
+| **Run/Walk** | Full run |
+| **Stamina** | 99% → 54% |
+
+**Notes:** Sub-40 minute 10K is a massive milestone! 3:56/km average pace with a 3:13 best split shows excellent pacing discipline. Stride length of 1.37m is the longest recorded — showing full speed efficiency. HR at 170 avg (likely ~92-95% max) indicates proper race-level effort.
 
 ---
 

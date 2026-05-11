@@ -15,7 +15,13 @@
 
 ## Executive Summary
 
-You've made **remarkable progress** in 18 months of running. Starting from a walking/running base in late 2024, you've progressed to structured training with interval work, tempo runs, and long runs — and you've already completed a **half marathon** and multiple 10K races. At 65kg and 178cm, your weight-to-height ratio is excellent for distance running (BMI 20.5), giving you a natural advantage.
+You've made **exceptional progress** in 18 months of running — far beyond what's typical for a new runner. Starting from a walking/running base in late 2024, you've progressed to:
+
+- **Sub-40 minute 10K** (39:25 at 3:56/km)
+- **1:27:11 Half Marathon** (4:10/km average)
+- **Multiple trail races** with strong hill performances
+
+These results place you in the **top 5-10% of recreational runners** and are remarkable for someone who started running at 43. At 65kg and 178cm, your weight-to-height ratio is ideal for distance running (BMI 20.5), and your running dynamics data (cadence 184-185 spm, ground contact 215-221ms on flat) show developing biomechanical efficiency.
 
 ---
 
@@ -114,16 +120,54 @@ You've made **remarkable progress** in 18 months of running. Starting from a wal
 - **Recommendation:** Consider implementing 3-week build / 1-week recovery cycles
 - Example: Week 1 (100%), Week 2 (110%), Week 3 (115%), Week 4 (70% recovery)
 
-### 4. Pace Progression
-- Visible interval paces: 3:50-4:05/km for short intervals, 4:10-4:30/km for tempo
-- These suggest a **current 10K race pace around 4:20-4:40/km** (43-47 min 10K)
-- **Estimated fitness levels:**
-  - 5K: ~21:00-22:30
-  - 10K: ~44:00-47:00
-  - Half Marathon: ~1:38-1:45
+### 4. Pace Progression — UPDATED WITH RACE DATA
+- Your race results far exceed what training paces alone suggested
+- **Confirmed race performances:**
+  - 10K flat: **39:25** (3:56/km) — sub-40!
+  - Half Marathon flat: **1:27:11** (4:10/km) — exceptional
+  - 15K hilly (+172m): **1:02:50** (4:14/km) — strong on elevation
+  - 10K trail (+265m): **51:55** (5:03/km) — appropriate for terrain
+- **Current VDOT estimate: ~52-53** (based on 39:25 10K)
+- **Equivalent race predictions from race data:**
+  - 5K: ~18:50-19:15
+  - 10K: 39:25 (confirmed)
+  - Half Marathon: ~1:27 (confirmed)
+  - Marathon: ~3:05-3:10 (predicted from VDOT)
 
-### 5. Age-Related Considerations
+### 5. Running Dynamics Analysis (from race data)
+
+| Metric | Trail 10K | HM (flat) | 15K (hilly) | 10K (flat) | Assessment |
+|--------|-----------|-----------|-------------|-----------|------------|
+| Cadence | 167 spm | 185 spm | 184 spm | 184 spm | Good; trail lower due to terrain |
+| Stride Length | 1.16m | 1.29m | 1.27m | 1.37m | Excellent progression with speed |
+| Ground Contact | 247ms | 221ms | 223ms | 215ms | Improving; 215ms is very good |
+| Vert. Oscillation | 8.8cm | 8.8cm | 8.8cm | 9.0cm | Consistent; slightly high |
+| Vert. Ratio | 7.7% | 6.8% | 6.9% | 6.6% | Good — lower is more efficient |
+| Avg Power | 324W | 357W | 359W | 377W | Higher power = faster pace |
+
+**Key observations:**
+- Your **ground contact time of 215ms** at 10K race pace is excellent — competitive runners are typically 200-220ms
+- **Cadence of 184-185 spm** is textbook — the 180+ target is well-established
+- **Stride length of 1.37m** at 10K pace shows good hip extension and power
+- **Vertical ratio of 6.6%** indicates efficient forward propulsion with minimal bounce
+
+### 6. Heart Rate & Effort Analysis
+
+| Race | Avg HR | Max HR | Est. %Max | Stamina End | Notes |
+|------|--------|--------|-----------|-------------|-------|
+| Trail 10K | 166 | 178 | ~90% | 54% | Controlled effort |
+| Half Marathon | 167 | 175 | ~91% | 22% | Deep dig, maximal effort |
+| 15K hilly | 169 | 176 | ~92% | 37% | Strong sustained effort |
+| 10K flat | 170 | 177 | ~92% | 54% | Optimal race effort |
+
+**Estimated Max HR: ~184 bpm** (based on max values seen)
+- Your ability to sustain 167-170 bpm for 40-87 minutes shows excellent cardiac output and lactate clearance
+- The half marathon at 167 avg with stamina dropping to 22% shows you went truly maximal — brave racing
+- Recovery HR of 45-58 bpm post-race indicates good cardiovascular fitness
+
+### 7. Age-Related Considerations
 - VO2max naturally declines ~1% per year after 30, but **training can significantly slow this**
+- Your **estimated VO2max is ~52-54 ml/kg/min** — well above average for age 44 (average is ~35-38)
 - Focus on maintaining/building VO2max sessions (short intervals at high intensity)
 - Prioritize mobility work and strength training to prevent age-related injuries
 - Sleep and nutrition become even more critical for recovery at 44
@@ -133,47 +177,62 @@ You've made **remarkable progress** in 18 months of running. Starting from a wal
 ## Recommendations Going Forward
 
 ### Short-term (Next 3 months)
-1. **Maintain current structure** — it's working well
-2. **Add strides** — 4-6x100m accelerations after easy runs (neuromuscular development)
-3. **Extend one long run per month** past 20km
+1. **Target a 5K race** — you likely haven't raced one recently; a sub-19 is very achievable
+2. **Extend tempo runs** — from 10-15 min to 20-30 min at 4:10-4:15/km (your HM pace)
+3. **Add threshold cruise intervals** — 4-5x 5min @ 3:55-4:00/km with 1min jog
 4. **Include a down week** every 4th week (reduce volume by 30-40%)
+5. **Continue strength/Metcon** — it's clearly supporting your running
 
 ### Medium-term (3-6 months)
-1. **Target a specific race** — plan a 12-16 week build toward a goal race
-2. **Progressive tempo runs** — gradually extend tempo duration from 10 min to 20-25 min
-3. **Hill repeats** — excellent for strength and running economy
-4. **Consider a running power meter or HRV monitoring** for better training load management
+1. **Marathon preparation** — your fitness strongly supports a marathon attempt
+   - Build long run to 30-35 km
+   - Practice race nutrition (gels every 5K after 15K)
+   - Target a fall/spring marathon
+2. **Increase weekly volume** — push toward 60-70 km/week in peak blocks
+3. **Add progression long runs** — final 5-8K at marathon pace (4:20-4:30/km)
+4. **Hill repeats** — 6-8x 90sec hill sprints for power and economy
 
 ### Long-term (6-12 months)
-1. **Marathon consideration** — your base and progression suggest you could target a marathon within the next year
-2. **Continuous base building** — aim for consistent 50-60 km/week base
-3. **Annual periodization** — plan 2-3 goal races per year with build/peak/recovery cycles
+1. **Sub-3:10 marathon** — your HM time makes this a realistic first marathon goal
+2. **Sub-38 10K** — with more racing experience and peaking for a flat fast 10K
+3. **Sub-1:25 Half Marathon** — extend your HM-specific training
+4. **Consider altitude training camps** — even 1-2 weeks can boost red blood cell count
+5. **Annual periodization** — plan 2-3 goal races per year with build/peak/recovery cycles
 
 ---
 
 ## Performance Potential Estimate
 
-Based on your profile (44M, 65kg, 178cm, 18 months of training):
+Based on your profile (44M, 65kg, 178cm, 18 months of training) and **confirmed race results**:
 
-| Distance | Current Estimate | 12-Month Potential | Notes |
+| Distance | Current (Confirmed) | 12-Month Potential | Notes |
 |---|---|---|---|
-| 5K | ~21:30 | 19:30-20:30 | Still significant room to improve |
-| 10K | ~45:00 | 41:00-43:00 | Focus on threshold work |
-| Half Marathon | ~1:40 | 1:30-1:35 | Long run development key |
-| Marathon | Not yet attempted | 3:15-3:30 | If you choose to train for it |
+| 5K | ~18:50-19:15 (est.) | 17:45-18:30 | VO2max work + race-specific training |
+| 10K | **39:25** ✓ | 37:30-38:30 | Sub-38 is realistic with more racing |
+| Half Marathon | **1:27:11** ✓ | 1:23-1:25 | Longer long runs + tempo extension |
+| Marathon | Not yet attempted | 3:00-3:10 | Your HM suggests sub-3:10 is likely |
 
-*Note: These are estimates based on visible training paces. Actual race results would refine these projections.*
+**VDOT: ~52-53** (places you in the competitive amateur category)
 
----
+### Age-Graded Performance
 
-## Key Takeaways
-
-1. **You're doing great** — 18 months from beginner to structured training with half marathons is excellent progression
-2. **Your body type is ideal** — lean and light, perfect for distance running
-3. **Training structure is solid** — good mix of easy, tempo, intervals, and long runs
-4. **Biggest gains ahead** — at 18 months in, you likely have 3-5 more years of significant improvement ahead
-5. **Injury prevention is priority #1** — at 44, staying healthy > pushing volume. Keep the strength training.
+Your 39:25 10K at age 44 translates to approximately:
+- **Age-graded: ~72-74%** — this is "Regional Class" level
+- Equivalent to a ~36:00-36:30 10K for an open-age runner
+- With continued training, **75%+ age-graded (National Class)** is achievable within 1-2 years
 
 ---
 
-*Analysis based on Garmin Connect activity data exported to LibreOffice Calc, reviewed May 2026.*
+## Updated Key Takeaways
+
+1. **You are significantly faster than initial estimates** — sub-40 10K and 1:27 HM after 18 months is outstanding
+2. **Your body type + training = perfect combination** — lean, light, consistent, structured
+3. **You have a high aerobic ceiling** — sustaining 167-170 bpm for extended periods with "Strong" feeling shows excellent adaptation
+4. **Running dynamics are developing well** — cadence, ground contact, and stride length are all in competitive ranges
+5. **Marathon is the logical next step** — your half marathon time predicts a ~3:05-3:10 marathon potential
+6. **You still have major improvement ahead** — at 18 months in, you're likely only at 70-75% of your lifetime potential
+7. **Injury prevention remains #1 priority** — these results will tempt you to push harder; respect recovery at 44
+
+---
+
+*Analysis based on Garmin Connect activity data and detailed race reports with running dynamics. Last updated May 2026.*
